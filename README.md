@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A855F7,100:06B6D4&height=220&section=header&text=Reiber%20Lozano&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20·%20Data%20Science%20·%20Automation%20Builder&descSize=18&descColor=e2d9f3&descAlignY=60&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A855F7,100:06B6D4&height=220&section=header&text=Reiber%20Lozano&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20·%20Data%20Engineer%20·%20AI%20%26%20ML&descSize=18&descColor=e2d9f3&descAlignY=60&animation=fadeIn" width="100%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=720&lines=Construyendo+soluciones+con+Inteligencia+Artificial+%F0%9F%A4%96;LLMs+%C2%B7+RAG+%C2%B7+Generative+AI+%C2%B7+Agents;Machine+Learning+%C2%B7+Data+Science+%C2%B7+Pipelines;Automatizaci%C3%B3n+inteligente+de+procesos+con+n8n;Fullstack+AI-First+%E2%80%94+FastAPI+%C2%B7+React+%C2%B7+NestJS" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=720&lines=Ingenier%C3%ADa+de+datos+con+Python%2C+Spark+SQL+y+AWS;ETL+%C2%B7+ELT+%C2%B7+Airflow+%C2%B7+Gobierno+de+datos;Inteligencia+Artificial+y+Machine+Learning;Automatizaci%C3%B3n+y+desarrollo+de+software" />
 </div>
 
 <br/>
@@ -15,20 +15,21 @@
   &nbsp;
   <img src="https://img.shields.io/github/followers/Wizar-Cyber?style=for-the-badge&color=06B6D4&labelColor=0d1117&label=FOLLOWERS"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/Open%20to%20work-AI%20%2F%20Data%20%2F%20Automation-7C3AED?style=for-the-badge&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/Disponible-Data%20Engineering%20%2F%20AI%20%2F%20ML-7C3AED?style=for-the-badge&labelColor=0d1117"/>
 </div>
 
 ---
 
 ## 🧠 Sobre mí
 
-Soy **Reiber Lozano**,  **Ingeniero de Software** de la **Fundación Universitaria María Cano**, Medellín 🇨🇴, y fundador de **SmartFlow Automatización** — una operación técnica orientada a construir soluciones reales con IA, automatización de procesos y desarrollo fullstack.
+Soy **Reiber Lozano**, **Ingeniero de Software e Ingeniero de Datos** radicado en Medellín, Colombia. Trabajo en ingesta, transformación, calidad y gobierno de datos con Python, Spark SQL, AWS y Apache Airflow, además de desarrollar soluciones de inteligencia artificial y machine learning.
 
-Me muevo en la intersección de tres dominios:
+Trabajo en cuatro especialidades complementarias:
 
 - **🤖 AI Engineering** — LLMs (GPT-4o, Claude, Gemini, Groq), RAG pipelines, agentes autónomos, embeddings, vector search
 - **📊 Data Science & ML** — análisis exploratorio, modelos predictivos, visualización, scikit-learn, pandas, pipelines de datos
-- **⚙️ Automatización inteligente** — workflows n8n, integración de APIs, procesamiento de contenido multimedia a escala
+- **⚙️ Automatización inteligente** — workflows n8n, integración de APIs y procesamiento de datos
+- **📐 Ingeniería de software** — APIs, aplicaciones web, bases de datos y despliegue
 
 > *"No uso la IA como caja negra — la entiendo, la diseño y la integro con criterio de ingeniería."*
 
@@ -108,6 +109,10 @@ Me muevo en la intersección de tres dominios:
 #### 🗄️ Datos & Infraestructura
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Spark_SQL-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
@@ -126,6 +131,13 @@ Me muevo en la intersección de tres dominios:
 ---
 
 ## 🚀 Proyectos Destacados
+
+- [**ProcureTrack**](https://github.com/Wizar-Cyber/procurement-platform) — ingesta incremental de oportunidades públicas de SAM.gov, transformación de datos y carga en PostgreSQL.
+- [**AI Gmail Bot**](https://github.com/Wizar-Cyber/ai-gmail-bot) — procesamiento de correo con Google Cloud Pub/Sub y RAG.
+- [**CanTrack CRM**](https://github.com/Wizar-Cyber/CanTrack-CRM) — CRM con enriquecimiento de datos, scraping y modelos de lenguaje.
+- [**CRM EZpermitsTX**](https://github.com/Wizar-Cyber/CRM_EZpermitsTX) — CRM full-stack con PostgreSQL y analítica operativa.
+- [**FUMC Analytic-Core**](https://github.com/Wizar-Cyber/FUMC_Analytic-Core) — proyecto académico de analítica estudiantil con datos sintéticos.
+- [**SmartFlow**](https://github.com/Wizar-Cyber/SmartFlow) — automatización e integración de procesos con Python y n8n.
 
 <table>
   <tr>
@@ -202,7 +214,7 @@ Me muevo en la intersección de tres dominios:
     <img src="https://img.shields.io/badge/SmartFlow_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://reiberlozano.netlify.app" target="_blank">
+  <a href="https://reiber.netlify.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/>
   </a>
   &nbsp;
