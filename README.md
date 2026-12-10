@@ -24,6 +24,8 @@
 
 Soy **Reiber Lozano**, **Ingeniero de Software e Ingeniero de Datos** radicado en Medellín, Colombia. Trabajo en ingesta, transformación, calidad y gobierno de datos con Python, Spark SQL, AWS y Apache Airflow, además de desarrollar soluciones de inteligencia artificial y machine learning.
 
+**Instagram:** [@ripreverse](https://www.instagram.com/ripreverse/)
+
 Trabajo en cuatro especialidades complementarias:
 
 - **🤖 AI Engineering** — LLMs (GPT-4o, Claude, Gemini, Groq), RAG pipelines, agentes autónomos, embeddings, vector search
