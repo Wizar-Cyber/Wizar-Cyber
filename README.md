@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A855F7,100:06B6D4&height=220&section=header&text=Reiber%20Lozano&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20·%20Data%20Engineer%20·%20AI%20%26%20ML&descSize=18&descColor=e2d9f3&descAlignY=60&animation=fadeIn" width="100%"/>
+  <img src="./BanerReiber.png" alt="Reiber Lozano — Software Engineer, Data Engineer e IA/ML" width="100%"/>
 </div>
 
 <br/>
