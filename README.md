@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./BanerReiber.png" alt="Reiber Lozano — Software Engineer, Data Engineer e IA/ML" width="100%"/>
+  <img src="./BanerReiber.png?v=20261209" alt="Reiber Lozano — Software Engineer, Data Engineer e IA/ML" width="100%"/>
 </div>
 
 <br/>
